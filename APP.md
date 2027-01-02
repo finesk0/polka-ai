@@ -1,5 +1,7 @@
 # Полка в Telegram, на компьютере и телефоне
 
+[English guide](README.en.md#install-on-your-devices) · [Полка AI](README.md)
+
 **[Скачать для Windows · MSI](https://github.com/finesk0/polka-ai/releases/latest/download/Polka-Windows-x64.msi)** · **[Скачать расширение · ZIP](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.1/Polka-Extension-1.0.1.zip)**
 
 [Открыть Mini App](https://t.me/PolkaShelfAi?startapp) · [Войти в браузере](https://app.polkashelf.ru/) · [К началу](README.md)

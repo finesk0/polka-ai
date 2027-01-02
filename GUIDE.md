@@ -1,5 +1,7 @@
 # Как пользоваться Полкой
 
+[English guide](README.en.md#ask-polka) · [Полка AI](README.md)
+
 [К началу](README.md) · [Открыть Полку](https://app.polkashelf.ru/) · [Потренироваться в демо](https://polkashelf.ru/#demo) · [Примеры с источниками](EXAMPLES.md)
 
 Начни с [бота в Telegram](https://t.me/PolkaShelfAi) или [открой приложение](https://app.polkashelf.ru/). Чтобы продолжить разговор с ботом на компьютере, войди через тот же аккаунт Telegram. Если хочешь пользоваться Полкой без Telegram, [создай отдельный аккаунт](APP.md).

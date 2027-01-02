@@ -1,5 +1,7 @@
 # Бесплатная Полка и Pro
 
+[English guide](README.en.md#plans) · [Полка AI](README.md)
+
 [Тарифы на сайте](https://polkashelf.ru/#plans) · [Проверить тариф в Telegram](https://t.me/PolkaShelfAi?start=pro) · [К началу](README.md)
 
 Сколько осталось карточек, вопросов и подробных разборов, видно в **Кабинете** или по команде `/plan` у [бота](https://t.me/PolkaShelfAi). Там же указана дата обновления лимитов по UTC.

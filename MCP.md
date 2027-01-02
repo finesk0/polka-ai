@@ -1,5 +1,7 @@
 # Полка в твоём ИИ
 
+[English guide](README.en.md#connect-your-ai-assistant-with-mcp) · [Полка AI](README.md)
+
 [Открыть Полку](https://app.polkashelf.ru/) · [Посмотреть на сайте](https://polkashelf.ru/#mcp) · [К началу](README.md)
 
 Представь, что ты сохранил несколько роликов про монтаж, а сценарий пишешь в Claude или Codex. Подключи Полку через MCP, чтобы искать материалы прямо в этом чате и возвращать готовые идеи на Полку.

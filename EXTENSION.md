@@ -1,5 +1,7 @@
 # Сохранить в Полку
 
+[English guide](README.en.md#save-from-your-browser) · [Полка AI](README.md)
+
 **[Скачать расширение для Chrome и Яндекс Браузера · ZIP](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.1/Polka-Extension-1.0.1.zip)** · [Открыть Полку](https://app.polkashelf.ru/) · [К началу](README.md)
 
 Нашёл рецепт на компьютере? Нажми значок Полки. На телефоне рецепт появится в том же аккаунте. Расширение **1.0.1** работает через [веб-версию](APP.md#в-браузере). Устанавливать приложение Windows необязательно.

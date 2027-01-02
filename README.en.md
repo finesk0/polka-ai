@@ -24,7 +24,13 @@ Polka finds the video, brings up the restaurant card and tells you whether you c
 
 **[Open in Telegram](https://t.me/PolkaShelfAi?startapp)** · [Use the web app](https://app.polkashelf.ru/?lang=en) · [Read the English guide](https://polkashelf.ru/en/guide) · [Compare plans](#plans)
 
-Sign in with the same Telegram account on each device. To switch the bot to English, send `/language en` to [@PolkaShelfAi](https://t.me/PolkaShelfAi). Use `/language ru` for Russian.
+**Already using the bot?** Choose **Sign in with Telegram** on each device to open the same library. If Telegram is on your phone, scan the QR code. Check the device and both words before confirming.
+
+**Prefer to start without Telegram?** [Create a separate web library](https://polkashelf.ru/en/guide/web) with a passkey. Keep your recovery code in a safe place. This library stays separate from your Telegram account.
+
+To switch the bot to English, send `/language en` to [@PolkaShelfAi](https://t.me/PolkaShelfAi). Use `/language ru` for Russian.
+
+[Browser extension](#save-from-your-browser) · [AI chat](#ask-polka) · [Folder tree](#explore-your-library-on-desktop) · [MCP widget](#connect-your-ai-assistant-with-mcp) · [Installation](#install-on-your-devices)
 
 ## A restaurant video or a shot list?
 
@@ -48,7 +54,7 @@ Click the Polka icon to save the current page. Start typing to pause the countdo
 2. Open `chrome://extensions` in desktop Chrome or `browser://extensions` in Yandex Browser. Turn on **Developer mode**, click **Load unpacked** and select the folder containing `manifest.json`.
 3. Sign in to the [web app](https://app.polkashelf.ru/?lang=en) in that browser profile, pin the extension and try it on a recipe.
 
-To update an unpacked copy, replace the files in the same folder and click **Reload** on the extensions page.
+The extension uses your browser’s interface language. To update an unpacked copy, replace the files in the same folder and click **Reload** on the extensions page.
 
 ## Ask Polka
 
@@ -65,6 +71,8 @@ You can also stay in the [Telegram chat](https://t.me/PolkaShelfAi). Ask “Show
 [![Polka desktop in dark mode with recent saves and folders](images/en/desktop-night.png)](https://polkashelf.ru/en/#demo)
 
 Open **Tree** to see how folders and cards fit together. Follow a branch or search for a word you remember. Open the original, copy a summary or ask for a deeper analysis.
+
+[![The Where to eat folder expanded into a tree with four restaurant cards in Moscow](images/en/tree-branch.png)](https://polkashelf.ru/en/#demo)
 
 - **Import** bookmarks from Instagram or TikTok exports and YouTube playlists from Google Takeout. Preview the archive on your device. Pro can hold up to 10,000 imported links. Select up to five at once for analysis. Only the items you turn into new cards count toward the card limit.
 - **Share a card** with a friend on Polka. Preview the title, note and short summary before sending. Your detailed analysis stays private.
@@ -109,4 +117,4 @@ Both plans include reading existing cards, writing notes, reminders, export, MCP
 
 ---
 
-Polka AI (Полка) is built by [Valerii Finesko](https://finesko.polkashelf.ru/work/polka/en.html). This repository hosts product guides, screenshots and [public downloads](https://github.com/finesk0/polka-ai/releases). The application source code is private.
+Polka AI (Полка) is built by [Valerii Finesko](https://finesko.polkashelf.ru/work/polka/en.html) ([@finesk0](https://github.com/finesk0)). This repository hosts product guides, screenshots and [public downloads](https://github.com/finesk0/polka-ai/releases). The application source code is private.
