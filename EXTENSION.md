@@ -1,12 +1,12 @@
 # Сохранить в Полку
 
-**[Скачать расширение для Chrome и Яндекс Браузера · ZIP](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.0/Polka-Extension-1.0.0.zip)** · [Открыть Полку](https://app.polkashelf.ru/) · [К началу](README.md)
+**[Скачать расширение для Chrome и Яндекс Браузера · ZIP](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.1/Polka-Extension-1.0.1.zip)** · [Открыть Полку](https://app.polkashelf.ru/) · [К началу](README.md)
 
-Нашёл рецепт на компьютере? Нажми значок Полки. На телефоне рецепт появится в том же аккаунте. Расширение **1.0.0** работает через [веб-версию](APP.md#в-браузере). Устанавливать приложение Windows необязательно.
+Нашёл рецепт на компьютере? Нажми значок Полки. На телефоне рецепт появится в том же аккаунте. Расширение **1.0.1** работает через [веб-версию](APP.md#в-браузере). Устанавливать приложение Windows необязательно.
 
 ## Установка на компьютере
 
-1. Распакуй [Polka-Extension-1.0.0.zip](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.0/Polka-Extension-1.0.0.zip) в постоянную папку, например «Документы/Полка». Оставь её на диске после установки.
+1. Распакуй [Polka-Extension-1.0.1.zip](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.1/Polka-Extension-1.0.1.zip) в постоянную папку, например «Документы/Полка». Оставь её на диске после установки.
 2. Введи в адресную строку **Chrome** `chrome://extensions` или **Яндекс Браузера** `browser://extensions` и нажми Enter.
 3. Включи **Режим разработчика**. Нажми **Загрузить распакованное расширение** и выбери папку, в которой лежит `manifest.json`.
 4. Закрепи **Сохранить в Полку** на панели браузера. Открой [app.polkashelf.ru](https://app.polkashelf.ru/) в этом же профиле браузера и войди в свой аккаунт. Если пользуешься ботом, выбери **Войти через Telegram**.

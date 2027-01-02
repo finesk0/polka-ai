@@ -1,4 +1,11 @@
 <a id="полка-ai"></a>
+
+# Polka AI · Полка
+
+**Русский** · [English](README.en.md)
+
+Полка — личная библиотека с ИИ в Telegram, браузере и на Windows. Сохраняй видео, статьи и скриншоты, добавляй пару слов о том, что зацепило, и находи нужное через чат.
+
 <p align="center">
   <a href="https://polkashelf.ru/#demo">
     <picture>
@@ -16,7 +23,7 @@
 <a id="скачать-полку"></a>
 <p align="center">
   <a href="https://github.com/finesk0/polka-ai/releases/latest/download/Polka-Windows-x64.msi"><img src="images/get-windows.png" width="270" alt="Скачать Полку для Windows 10 и 11 x64, MSI"></a>
-  <a href="https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.0/Polka-Extension-1.0.0.zip"><img src="images/get-extension.png" width="270" alt="Скачать расширение для Chrome и Яндекс Браузера, ZIP"></a>
+  <a href="https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.1/Polka-Extension-1.0.1.zip"><img src="images/get-extension.png" width="270" alt="Скачать расширение для Chrome и Яндекс Браузера, ZIP"></a>
 </p>
 
 <p align="center">
@@ -26,11 +33,14 @@
   <a href="https://raw.githubusercontent.com/finesk0/polka-ai/main/media/polka-tour.mp4">Скачать обзор · 35 с, MP4</a>
 </p>
 
-**Полка ai** собирает ссылки, ролики, файлы и заметки в личную библиотеку. ИИ выделяет главное, выбирает папку и учитывает, зачем ты это сохранил. У бота в Telegram, приложения и расширения одна библиотека, если войти в тот же аккаунт.
+Войди через один аккаунт Telegram на всех устройствах. Сохранённое из браузера появится и в боте, и в приложении.
 
 [Расширение](#как-сохранить-из-браузера) · [Древо](#как-найти-сохранённое) · [Виджет MCP](#полка-в-твоём-ии) · [Чат](#о-чём-спросить-ии) · [Друзья](#отправить-другу) · [Тарифы](#тарифы-и-поддержка)
 
+Нужен английский интерфейс? Открой [English version](https://polkashelf.ru/en/) или отправь боту `/language en`. Вернуться на русский можно командой `/language ru`.
+
 <a id="как-сохранить-из-браузера"></a>
+
 ## Из браузера в один клик
 
 Нашёл рецепт фокаччи? Нажми значок Полки в **Chrome или Яндекс Браузере**. Через пять секунд расширение отправит ссылку. Если хочешь испечь хлеб в субботу, нажми **Зачем сохраняешь?** Отсчёт остановится. Добавь подпись, включи **Напомнить** и выбери **В выходные**.
@@ -49,7 +59,7 @@
 
 ### Установка расширения
 
-1. [**Скачай ZIP**](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.0/Polka-Extension-1.0.0.zip) и распакуй его в постоянную папку.
+1. [**Скачай ZIP**](https://github.com/finesk0/polka-ai/releases/download/extension-v1.0.1/Polka-Extension-1.0.1.zip) и распакуй его в постоянную папку.
 2. Открой `chrome://extensions` или `browser://extensions`. Включи **Режим разработчика** и нажми **Загрузить распакованное расширение**. Выбери папку с `manifest.json`.
 3. Закрепи значок Полки и [войди в аккаунт](https://app.polkashelf.ru/) в том же профиле браузера.
 
@@ -219,4 +229,4 @@
 
 **[Открыть Полку в Telegram](https://t.me/PolkaShelfAi?startapp)** · [Начать в браузере](https://app.polkashelf.ru/) · [Все выпуски](https://github.com/finesk0/polka-ai/releases)
 
-Полку создал [Валерий Финеско](https://finesko.polkashelf.ru/). Здесь собраны инструкции, примеры и установочные файлы. Исходный код сервера закрыт.
+Полку создал [Валерий Финеско](https://finesko.polkashelf.ru/work/polka/) ([@finesk0](https://github.com/finesk0)). Здесь собраны инструкции, примеры и установочные файлы. Исходный код сервера закрыт.
